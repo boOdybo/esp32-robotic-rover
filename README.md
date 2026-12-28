@@ -7,3 +7,6 @@ Open the sketch in Arduino IDE: `robot_esp32_v2/robot_esp32_v2.ino`. Board targe
 
 ## Build verification
 PASS. Arduino ESP32 core 3.3.8, classic ESP32 Huge APP partition. Flash 1,659,148 bytes (52%); static RAM 63,048 bytes (19%). No hardware test or calibration was performed.
+
+## Browser preview
+[Standalone educational interface source](docs/index.html). Local mock of original dashboard: selectable manual/auto/voice tabs and directional UI selections only. No sensor values, map path, voice recording, microphone permission or device communication. No motor command is sent. Local interaction and JavaScript syntax checks passed.
