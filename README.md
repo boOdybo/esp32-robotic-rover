@@ -16,7 +16,7 @@ An educational mobile-robot controller built around the classic ESP32. The sourc
 Manual command input and autonomous range sensing are handled separately; the firmware manages directional states and exposes status through its local interface.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["Bluetooth serial commands"]:::input
     B["Local dashboard commands"]:::input
     C["Ultrasonic distance"]:::input
